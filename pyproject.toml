@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "rag-langchain"
+version = "0.1.0"
+description = ""
+authors = ["Charlotte <natashaonyango97@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+langchain-cli = "^0.0.37"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
